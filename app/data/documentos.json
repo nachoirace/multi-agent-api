@@ -1,0 +1,50 @@
+[
+  {
+    "id": "VENT-2024",
+    "titulo": "Informe de ventas 2024 - Auriculares Aura X",
+    "fuente": "Área Comercial",
+    "fecha": "2025-01-15",
+    "etiquetas": ["ventas", "unidades", "facturacion", "precio", "2024", "trimestres"],
+    "contenido": "Ventas de Auriculares Aura X en 2024, en unidades por trimestre: Q1 1200, Q2 1350, Q3 1500, Q4 2150. Total anual: 6200 unidades. Precio promedio de venta: 42000 pesos por unidad."
+  },
+  {
+    "id": "VENT-2025",
+    "titulo": "Informe de ventas 2025 - Auriculares Aura X",
+    "fuente": "Área Comercial",
+    "fecha": "2026-01-14",
+    "etiquetas": ["ventas", "unidades", "facturacion", "precio", "2025", "trimestres"],
+    "contenido": "Ventas de Auriculares Aura X en 2025, en unidades por trimestre: Q1 1480, Q2 1620, Q3 1390, Q4 2610. Total anual: 7100 unidades. Precio promedio de venta: 45000 pesos por unidad. La caída del Q3 se explica por un quiebre de stock de 5 semanas en agosto."
+  },
+  {
+    "id": "RES-2025",
+    "titulo": "Reseñas de clientes 2025 - Auriculares Aura X",
+    "fuente": "Tienda online (reseñas verificadas)",
+    "fecha": "2026-01-10",
+    "etiquetas": ["reseñas", "opiniones", "clientes", "comentarios", "satisfaccion", "2025"],
+    "contenido": "Muestra de 8 reseñas verificadas de 2025:\n1. Excelente sonido y la batería dura muchísimo, los recomiendo.\n2. Muy cómodos para usar todo el día, la cancelación de ruido es genial.\n3. La conexión bluetooth se corta seguido, bastante decepcionante.\n4. Buena calidad de sonido, pero el estuche es frágil.\n5. Pésima batería, a los tres meses dura la mitad. No los recomiendo.\n6. Perfectos para el gimnasio, livianos y resistentes al sudor.\n7. Llegaron rápido y funcionan bien, buena relación precio-calidad.\n8. El micrófono es malo para llamadas, se escucha lejos."
+  },
+  {
+    "id": "DEV-2025",
+    "titulo": "Informe de devoluciones 2025 - Auriculares Aura X",
+    "fuente": "Postventa",
+    "fecha": "2026-01-20",
+    "etiquetas": ["devoluciones", "fallas", "garantia", "calidad", "2025"],
+    "contenido": "Devoluciones de Auriculares Aura X en 2025: 284 unidades devueltas. Motivos: fallas de conexión bluetooth 41%, batería 33%, otros 26%."
+  },
+  {
+    "id": "MKT-2025",
+    "titulo": "Campaña de fin de año 2025",
+    "fuente": "Marketing",
+    "fecha": "2026-01-05",
+    "etiquetas": ["marketing", "campaña", "black friday", "descuento", "2025"],
+    "contenido": "Campaña de Black Friday y Navidad en el Q4 2025 para Auriculares Aura X: descuento del 15% y envío gratis. Marketing le atribuye a la campaña el pico de ventas del cuarto trimestre."
+  },
+  {
+    "id": "COMP-2025",
+    "titulo": "Relevamiento de competencia 2025",
+    "fuente": "Inteligencia de mercado",
+    "fecha": "2025-12-01",
+    "etiquetas": ["competencia", "mercado", "participacion", "precios", "2025"],
+    "contenido": "Los auriculares Nimbus Pro (marca Eclipse) bajaron su precio un 10% en 2025 y ganaron 3 puntos de participación de mercado en la categoría inalámbricos."
+  }
+]

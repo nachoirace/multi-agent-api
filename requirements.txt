@@ -1,0 +1,26 @@
+# API
+fastapi>=0.168      # FastAPI(telemetry=...) para apagar su telemetría HTTP propia
+uvicorn[standard]>=0.30
+redis>=5.2
+
+# Orquestador multi-agente (Módulo 6) + checkpoints en Redis
+langgraph>=1.2
+langgraph-checkpoint-redis>=0.7
+langchain>=1.0
+langchain-core>=1.8
+langchain-openai>=1.8
+pydantic>=2.7
+python-dotenv>=1.0
+
+# Observabilidad: Phoenix (servidor + UI con `phoenix serve`) y la instrumentación OpenInference
+arize-phoenix>=12
+arize-phoenix-otel>=0.13
+openinference-instrumentation-langchain>=0.1.50
+
+# Prueba de carga
+httpx>=0.27
+
+# Tests
+pytest>=8
+pytest-asyncio>=0.23
+fakeredis>=2.26

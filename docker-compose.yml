@@ -1,0 +1,42 @@
+# docker compose up -d          → Redis 8 + Phoenix + la API
+# docker compose up -d redis phoenix   → sólo la infraestructura (y la API la corrés local con uvicorn)
+services:
+  redis:
+    image: redis:8   # Redis 8 ya trae los módulos JSON y Search que necesita el RedisSaver de LangGraph
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 10
+
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    ports:
+      - "6006:6006"   # UI + recepción de trazas (OTLP HTTP en /v1/traces)
+    volumes:
+      - phoenix-data:/mnt/data
+    environment:
+      - PHOENIX_WORKING_DIR=/mnt/data
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env        # OPENAI_API_KEY (cp .env.example .env)
+        required: false
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:6006
+    depends_on:
+      redis:
+        condition: service_healthy
+      phoenix:
+        condition: service_started
+
+volumes:
+  redis-data:
+  phoenix-data:
